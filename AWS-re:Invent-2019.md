@@ -14,7 +14,5 @@
 やりたい事：
 ・Builders Fair
 
-
-
 Note:
 ・昨年参加特典で300ドルOFF
